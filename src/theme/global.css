@@ -1,0 +1,209 @@
+/* === Fondo degradado elegante === */
+ion-content {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  min-height: 100%;
+  text-align: center;
+  font-family: var(--ion-font-family);
+  background: var(--ion-background-color);
+  color: var(--ion-text-color);
+  padding: 1.5rem;
+}
+
+/* === Tarjeta central === */
+.card {
+  background: #ffffff;
+  border-radius: 20px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+  padding: 2rem;
+  width: 90%;
+  max-width: 600px;
+  margin: 1rem auto;
+  transition: transform 0.3s ease;
+}
+
+.card:hover {
+  transform: scale(1.02);
+}
+
+/* === Títulos === */
+h1, h2 {
+  font-family: 'Poppins', sans-serif;
+  color: var(--ion-color-primary);
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+}
+
+/* === Párrafos === */
+p {
+  color: var(--ion-color-medium);
+  font-size: 1rem;
+  line-height: 1.6;
+  margin: 0.5rem 0;
+}
+
+/* === Barra inferior === */
+ion-tab-bar {
+  --background: #ffffff;
+  border-top: 1px solid rgba(0,0,0,0.05);
+}
+
+ion-tab-button {
+  --color-selected: var(--ion-color-primary);
+  font-family: 'Poppins', sans-serif;
+}
+
+/* === Responsivo === */
+@media (min-width: 768px) {
+  .card {
+    padding: 3rem;
+  }
+}
+/* === TARJETAS DE MENÚ === */
+.menu-cards {
+  display: flex;
+  flex-direction: column;
+  gap: 1.2rem;
+  width: 90%;
+  max-width: 600px;
+  margin: 1.5rem auto;
+}
+
+.mini-card {
+  background: white;
+  border-radius: 16px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.06);
+  padding: 1.2rem;
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.mini-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.08);
+}
+
+.mini-card h3 {
+  color: var(--ion-color-primary);
+  font-family: 'Poppins', sans-serif;
+  margin-bottom: 0.3rem;
+}
+
+.mini-card p {
+  color: var(--ion-color-medium);
+  font-size: 0.95rem;
+  line-height: 1.4;
+}
+
+/* Ícono grande centrado */
+.icono {
+  font-size: 2rem;
+  color: var(--ion-color-secondary);
+  margin-bottom: 0.5rem;
+}
+/* ======== Estilos para la pantalla de Variaciones ======== */
+
+.input-item {
+  --background: #ffffff;
+  border-radius: 12px;
+  margin-bottom: 1rem;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+ion-input {
+  font-size: 1rem;
+}
+
+ion-button {
+  margin-top: 1rem;
+  --border-radius: 12px;
+  --background: var(--ion-color-secondary);
+  font-weight: 600;
+  box-shadow: 0 6px 14px rgba(34, 197, 94, 0.3);
+}
+
+ion-button:hover {
+  transform: scale(1.02);
+  transition: 0.2s;
+}
+
+/* Resultado */
+.resultado {
+  margin-top: 1.5rem;
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 1rem;
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.05);
+}
+
+.resultado h3 {
+  color: var(--ion-color-primary);
+  font-weight: 600;
+}
+
+.pasos p {
+  text-align: left;
+  color: var(--ion-color-medium);
+  margin: 0.3rem 0;
+}
+/* ======== Mejora visual del resultado ======== */
+.resultado {
+  margin-top: 1.5rem;
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 1.2rem;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.06);
+}
+
+.resultado h3 {
+  color: var(--ion-color-primary);
+  margin-bottom: 0.5rem;
+  font-weight: 700;
+}
+
+.resultado h4 {
+  color: var(--ion-color-secondary);
+  font-size: 1.1rem;
+  font-weight: 600;
+  margin-top: 0.3rem;
+  margin-bottom: 1rem;
+}
+
+.pasos p {
+  text-align: left;
+  background: #f1f5f9;
+  border-radius: 10px;
+  padding: 0.6rem;
+  margin: 0.4rem 0;
+  font-size: 0.95rem;
+  color: var(--ion-color-medium);
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+}
+/* ==== Segmento de modos ==== */
+ion-segment {
+  margin: 1rem 0;
+  border-radius: 12px;
+  --background: #e0f2fe;
+}
+
+ion-segment-button {
+  --background: transparent;
+  --indicator-color: var(--ion-color-primary);
+  font-weight: 600;
+  color: var(--ion-color-dark);
+}
+
+ion-segment-button.ion-activated {
+  color: var(--ion-color-primary);
+}
+
+/* Mejorar resultado */
+.resultado {
+  margin-top: 1.5rem;
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 1.2rem;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.06);
+}

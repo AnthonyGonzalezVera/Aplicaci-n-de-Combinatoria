@@ -1,0 +1,20 @@
+/* For information on how to create your own theme, please see:
+http://ionicframework.com/docs/theming/ */
+:root {
+  /* === Paleta base moderna === */
+  --ion-color-primary: #2563eb;
+  --ion-color-primary-rgb: 37, 99, 235;
+  --ion-color-primary-contrast: #ffffff;
+
+  --ion-color-secondary: #22c55e;
+  --ion-color-light: #f8fafc;
+  --ion-color-medium: #475569;
+  --ion-color-dark: #0f172a;
+
+  /* Tipografía */
+  --ion-font-family: 'Poppins', 'Segoe UI', sans-serif;
+
+  /* Fondo general */
+  --ion-background-color: linear-gradient(180deg, #e0f2fe 0%, #f8fafc 100%);
+  --ion-text-color: var(--ion-color-dark);
+}
